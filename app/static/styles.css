@@ -1,0 +1,246 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #111827;
+  color: #e5e7eb;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 1rem 6rem;
+}
+
+h1,
+h2 {
+  margin: 0.5rem 0;
+}
+
+.section-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.75rem 0 1rem;
+}
+
+button {
+  border: 1px solid #374151;
+  background: #1f2937;
+  color: #e5e7eb;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+}
+
+.section-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+button.secondary {
+  background: #111827;
+}
+
+button.secondary.danger {
+  border-color: #7f1d1d;
+  color: #fecaca;
+}
+
+button.secondary.danger:hover {
+  background: #3f1c1c;
+}
+
+.selected-panels {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.selected-panel {
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  padding: 0.75rem;
+  background: rgba(11, 18, 32, 0.4);
+  cursor: pointer;
+  transition: border-color 120ms ease, box-shadow 120ms ease, background 120ms ease;
+}
+
+.selected-panel.active {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 1px #3b82f6;
+  background: rgba(30, 58, 138, 0.18);
+}
+
+.selected-panel:focus-visible {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px #3b82f6;
+}
+
+.chip-list {
+  min-height: 2.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding: 0.5rem;
+  background: #0b1220;
+  border: 1px solid #1f2937;
+  border-radius: 8px;
+}
+
+.chip {
+  font-size: 0.8rem;
+  background: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 99px;
+  padding: 0.2rem 0.6rem;
+}
+
+.toolbar {
+  margin: 1rem 0 0.75rem;
+  display: flex;
+  gap: 0.75rem;
+}
+
+#search-input {
+  flex: 1;
+  border: 1px solid #374151;
+  background: #0b1220;
+  color: #e5e7eb;
+  border-radius: 8px;
+  padding: 0.6rem 0.75rem;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 0.6rem;
+}
+
+.hero-card {
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  padding: 0.45rem;
+  background: #0b1220;
+  cursor: pointer;
+}
+
+.hero-card img {
+  width: 100%;
+  border-radius: 6px;
+  display: block;
+}
+
+.hero-card .name {
+  margin-top: 0.35rem;
+  font-size: 0.78rem;
+}
+
+.hero-card.selected-my_heroes {
+  outline: 2px solid #22c55e;
+}
+
+.hero-card.selected-ally_heroes {
+  outline: 2px solid #38bdf8;
+}
+
+.hero-card.selected-enemy_heroes {
+  outline: 2px solid #ef4444;
+}
+
+.results {
+  margin-top: 1.5rem;
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  padding: 1rem;
+  background: #0b1220;
+}
+
+.recommendation {
+  border-top: 1px solid #1f2937;
+  padding-top: 0.8rem;
+  margin-top: 0.8rem;
+}
+
+.recommendation:first-child {
+  border-top: none;
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.muted {
+  color: #9ca3af;
+  font-size: 0.85rem;
+}
+
+.summary {
+  color: #cbd5e1;
+}
+
+.error {
+  margin-top: 1rem;
+  border: 1px solid #7f1d1d;
+  background: #3f1c1c;
+  padding: 0.8rem;
+  border-radius: 8px;
+}
+
+.bottom-nav {
+  position: fixed;
+  left: 50%;
+  bottom: 1rem;
+  transform: translateX(-50%);
+  width: min(520px, calc(100vw - 2rem));
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border: 1px solid #374151;
+  border-radius: 999px;
+  background: rgba(11, 18, 32, 0.95);
+  backdrop-filter: blur(8px);
+  z-index: 20;
+}
+
+.bottom-nav-btn {
+  border: 1px solid #374151;
+  background: #111827;
+  color: #e5e7eb;
+  border-radius: 999px;
+  padding: 0.7rem 0.9rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.bottom-nav-btn.active {
+  background: #2563eb;
+  border-color: #3b82f6;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .section-controls {
+    justify-content: stretch;
+  }
+
+  .section-actions {
+    width: 100%;
+    margin-left: 0;
+    justify-content: flex-end;
+  }
+
+  .selected-panels {
+    grid-template-columns: 1fr;
+  }
+}

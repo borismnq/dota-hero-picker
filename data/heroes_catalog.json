@@ -1,0 +1,510 @@
+[
+  {
+    "hero": "Abaddon",
+    "icon": "/static/heroes/abaddon.png"
+  },
+  {
+    "hero": "Alchemist",
+    "icon": "/static/heroes/alchemist.png"
+  },
+  {
+    "hero": "Ancient Apparition",
+    "icon": "/static/heroes/ancient-apparition.png"
+  },
+  {
+    "hero": "Anti-Mage",
+    "icon": "/static/heroes/anti-mage.png"
+  },
+  {
+    "hero": "Arc Warden",
+    "icon": "/static/heroes/arc-warden.png"
+  },
+  {
+    "hero": "Axe",
+    "icon": "/static/heroes/axe.png"
+  },
+  {
+    "hero": "Bane",
+    "icon": "/static/heroes/bane.png"
+  },
+  {
+    "hero": "Batrider",
+    "icon": "/static/heroes/batrider.png"
+  },
+  {
+    "hero": "Beastmaster",
+    "icon": "/static/heroes/beastmaster.png"
+  },
+  {
+    "hero": "Bloodseeker",
+    "icon": "/static/heroes/bloodseeker.png"
+  },
+  {
+    "hero": "Bounty Hunter",
+    "icon": "/static/heroes/bounty-hunter.png"
+  },
+  {
+    "hero": "Brewmaster",
+    "icon": "/static/heroes/brewmaster.png"
+  },
+  {
+    "hero": "Bristleback",
+    "icon": "/static/heroes/bristleback.png"
+  },
+  {
+    "hero": "Broodmother",
+    "icon": "/static/heroes/broodmother.png"
+  },
+  {
+    "hero": "Centaur Warrunner",
+    "icon": "/static/heroes/centaur-warrunner.png"
+  },
+  {
+    "hero": "Chaos Knight",
+    "icon": "/static/heroes/chaos-knight.png"
+  },
+  {
+    "hero": "Chen",
+    "icon": "/static/heroes/chen.png"
+  },
+  {
+    "hero": "Clinkz",
+    "icon": "/static/heroes/clinkz.png"
+  },
+  {
+    "hero": "Clockwerk",
+    "icon": "/static/heroes/clockwerk.png"
+  },
+  {
+    "hero": "Crystal Maiden",
+    "icon": "/static/heroes/crystal-maiden.png"
+  },
+  {
+    "hero": "Dark Seer",
+    "icon": "/static/heroes/dark-seer.png"
+  },
+  {
+    "hero": "Dark Willow",
+    "icon": "/static/heroes/dark-willow.png"
+  },
+  {
+    "hero": "Dawnbreaker",
+    "icon": "/static/heroes/dawnbreaker.png"
+  },
+  {
+    "hero": "Dazzle",
+    "icon": "/static/heroes/dazzle.png"
+  },
+  {
+    "hero": "Death Prophet",
+    "icon": "/static/heroes/death-prophet.png"
+  },
+  {
+    "hero": "Disruptor",
+    "icon": "/static/heroes/disruptor.png"
+  },
+  {
+    "hero": "Doom",
+    "icon": "/static/heroes/doom.png"
+  },
+  {
+    "hero": "Dragon Knight",
+    "icon": "/static/heroes/dragon-knight.png"
+  },
+  {
+    "hero": "Drow Ranger",
+    "icon": "/static/heroes/drow-ranger.png"
+  },
+  {
+    "hero": "Earth Spirit",
+    "icon": "/static/heroes/earth-spirit.png"
+  },
+  {
+    "hero": "Earthshaker",
+    "icon": "/static/heroes/earthshaker.png"
+  },
+  {
+    "hero": "Elder Titan",
+    "icon": "/static/heroes/elder-titan.png"
+  },
+  {
+    "hero": "Ember Spirit",
+    "icon": "/static/heroes/ember-spirit.png"
+  },
+  {
+    "hero": "Enchantress",
+    "icon": "/static/heroes/enchantress.png"
+  },
+  {
+    "hero": "Enigma",
+    "icon": "/static/heroes/enigma.png"
+  },
+  {
+    "hero": "Faceless Void",
+    "icon": "/static/heroes/faceless-void.png"
+  },
+  {
+    "hero": "Grimstroke",
+    "icon": "/static/heroes/grimstroke.png"
+  },
+  {
+    "hero": "Gyrocopter",
+    "icon": "/static/heroes/gyrocopter.png"
+  },
+  {
+    "hero": "Hoodwink",
+    "icon": "/static/heroes/hoodwink.png"
+  },
+  {
+    "hero": "Huskar",
+    "icon": "/static/heroes/huskar.png"
+  },
+  {
+    "hero": "Invoker",
+    "icon": "/static/heroes/invoker.png"
+  },
+  {
+    "hero": "Io",
+    "icon": "/static/heroes/io.png"
+  },
+  {
+    "hero": "Jakiro",
+    "icon": "/static/heroes/jakiro.png"
+  },
+  {
+    "hero": "Juggernaut",
+    "icon": "/static/heroes/juggernaut.png"
+  },
+  {
+    "hero": "Keeper of the Light",
+    "icon": "/static/heroes/keeper-of-the-light.png"
+  },
+  {
+    "hero": "Kez",
+    "icon": "/static/heroes/kez.png"
+  },
+  {
+    "hero": "Kunkka",
+    "icon": "/static/heroes/kunkka.png"
+  },
+  {
+    "hero": "Largo",
+    "icon": "/static/heroes/largo.png"
+  },
+  {
+    "hero": "Legion Commander",
+    "icon": "/static/heroes/legion-commander.png"
+  },
+  {
+    "hero": "Leshrac",
+    "icon": "/static/heroes/leshrac.png"
+  },
+  {
+    "hero": "Lich",
+    "icon": "/static/heroes/lich.png"
+  },
+  {
+    "hero": "Lifestealer",
+    "icon": "/static/heroes/lifestealer.png"
+  },
+  {
+    "hero": "Lina",
+    "icon": "/static/heroes/lina.png"
+  },
+  {
+    "hero": "Lion",
+    "icon": "/static/heroes/lion.png"
+  },
+  {
+    "hero": "Lone Druid",
+    "icon": "/static/heroes/lone-druid.png"
+  },
+  {
+    "hero": "Luna",
+    "icon": "/static/heroes/luna.png"
+  },
+  {
+    "hero": "Lycan",
+    "icon": "/static/heroes/lycan.png"
+  },
+  {
+    "hero": "Magnus",
+    "icon": "/static/heroes/magnus.png"
+  },
+  {
+    "hero": "Marci",
+    "icon": "/static/heroes/marci.png"
+  },
+  {
+    "hero": "Mars",
+    "icon": "/static/heroes/mars.png"
+  },
+  {
+    "hero": "Medusa",
+    "icon": "/static/heroes/medusa.png"
+  },
+  {
+    "hero": "Meepo",
+    "icon": "/static/heroes/meepo.png"
+  },
+  {
+    "hero": "Mirana",
+    "icon": "/static/heroes/mirana.png"
+  },
+  {
+    "hero": "Monkey King",
+    "icon": "/static/heroes/monkey-king.png"
+  },
+  {
+    "hero": "Morphling",
+    "icon": "/static/heroes/morphling.png"
+  },
+  {
+    "hero": "Muerta",
+    "icon": "/static/heroes/muerta.png"
+  },
+  {
+    "hero": "Naga Siren",
+    "icon": "/static/heroes/naga-siren.png"
+  },
+  {
+    "hero": "Nature's Prophet",
+    "icon": "/static/heroes/nature-s-prophet.png"
+  },
+  {
+    "hero": "Necrophos",
+    "icon": "/static/heroes/necrophos.png"
+  },
+  {
+    "hero": "Night Stalker",
+    "icon": "/static/heroes/night-stalker.png"
+  },
+  {
+    "hero": "Nyx Assassin",
+    "icon": "/static/heroes/nyx-assassin.png"
+  },
+  {
+    "hero": "Ogre Magi",
+    "icon": "/static/heroes/ogre-magi.png"
+  },
+  {
+    "hero": "Omniknight",
+    "icon": "/static/heroes/omniknight.png"
+  },
+  {
+    "hero": "Oracle",
+    "icon": "/static/heroes/oracle.png"
+  },
+  {
+    "hero": "Outworld Devourer",
+    "icon": "/static/heroes/outworld-devourer.png"
+  },
+  {
+    "hero": "Pangolier",
+    "icon": "/static/heroes/pangolier.png"
+  },
+  {
+    "hero": "Phantom Assassin",
+    "icon": "/static/heroes/phantom-assassin.png"
+  },
+  {
+    "hero": "Phantom Lancer",
+    "icon": "/static/heroes/phantom-lancer.png"
+  },
+  {
+    "hero": "Phoenix",
+    "icon": "/static/heroes/phoenix.png"
+  },
+  {
+    "hero": "Primal Beast",
+    "icon": "/static/heroes/primal-beast.png"
+  },
+  {
+    "hero": "Puck",
+    "icon": "/static/heroes/puck.png"
+  },
+  {
+    "hero": "Pudge",
+    "icon": "/static/heroes/pudge.png"
+  },
+  {
+    "hero": "Pugna",
+    "icon": "/static/heroes/pugna.png"
+  },
+  {
+    "hero": "Queen of Pain",
+    "icon": "/static/heroes/queen-of-pain.png"
+  },
+  {
+    "hero": "Razor",
+    "icon": "/static/heroes/razor.png"
+  },
+  {
+    "hero": "Riki",
+    "icon": "/static/heroes/riki.png"
+  },
+  {
+    "hero": "Ring Master",
+    "icon": "/static/heroes/ring-master.png"
+  },
+  {
+    "hero": "Rubick",
+    "icon": "/static/heroes/rubick.png"
+  },
+  {
+    "hero": "Sand King",
+    "icon": "/static/heroes/sand-king.png"
+  },
+  {
+    "hero": "Shadow Demon",
+    "icon": "/static/heroes/shadow-demon.png"
+  },
+  {
+    "hero": "Shadow Fiend",
+    "icon": "/static/heroes/shadow-fiend.png"
+  },
+  {
+    "hero": "Shadow Shaman",
+    "icon": "/static/heroes/shadow-shaman.png"
+  },
+  {
+    "hero": "Silencer",
+    "icon": "/static/heroes/silencer.png"
+  },
+  {
+    "hero": "Skywrath Mage",
+    "icon": "/static/heroes/skywrath-mage.png"
+  },
+  {
+    "hero": "Slardar",
+    "icon": "/static/heroes/slardar.png"
+  },
+  {
+    "hero": "Slark",
+    "icon": "/static/heroes/slark.png"
+  },
+  {
+    "hero": "Snapfire",
+    "icon": "/static/heroes/snapfire.png"
+  },
+  {
+    "hero": "Sniper",
+    "icon": "/static/heroes/sniper.png"
+  },
+  {
+    "hero": "Spectre",
+    "icon": "/static/heroes/spectre.png"
+  },
+  {
+    "hero": "Spirit Breaker",
+    "icon": "/static/heroes/spirit-breaker.png"
+  },
+  {
+    "hero": "Storm Spirit",
+    "icon": "/static/heroes/storm-spirit.png"
+  },
+  {
+    "hero": "Sven",
+    "icon": "/static/heroes/sven.png"
+  },
+  {
+    "hero": "Techies",
+    "icon": "/static/heroes/techies.png"
+  },
+  {
+    "hero": "Templar Assassin",
+    "icon": "/static/heroes/templar-assassin.png"
+  },
+  {
+    "hero": "Terrorblade",
+    "icon": "/static/heroes/terrorblade.png"
+  },
+  {
+    "hero": "Tidehunter",
+    "icon": "/static/heroes/tidehunter.png"
+  },
+  {
+    "hero": "Timbersaw",
+    "icon": "/static/heroes/timbersaw.png"
+  },
+  {
+    "hero": "Tinker",
+    "icon": "/static/heroes/tinker.png"
+  },
+  {
+    "hero": "Tiny",
+    "icon": "/static/heroes/tiny.png"
+  },
+  {
+    "hero": "Treant Protector",
+    "icon": "/static/heroes/treant-protector.png"
+  },
+  {
+    "hero": "Troll Warlord",
+    "icon": "/static/heroes/troll-warlord.png"
+  },
+  {
+    "hero": "Tusk",
+    "icon": "/static/heroes/tusk.png"
+  },
+  {
+    "hero": "Underlord",
+    "icon": "/static/heroes/underlord.png"
+  },
+  {
+    "hero": "Undying",
+    "icon": "/static/heroes/undying.png"
+  },
+  {
+    "hero": "Ursa",
+    "icon": "/static/heroes/ursa.png"
+  },
+  {
+    "hero": "Vengeful Spirit",
+    "icon": "/static/heroes/vengeful-spirit.png"
+  },
+  {
+    "hero": "Venomancer",
+    "icon": "/static/heroes/venomancer.png"
+  },
+  {
+    "hero": "Viper",
+    "icon": "/static/heroes/viper.png"
+  },
+  {
+    "hero": "Visage",
+    "icon": "/static/heroes/visage.png"
+  },
+  {
+    "hero": "Void Spirit",
+    "icon": "/static/heroes/void-spirit.png"
+  },
+  {
+    "hero": "Warlock",
+    "icon": "/static/heroes/warlock.png"
+  },
+  {
+    "hero": "Weaver",
+    "icon": "/static/heroes/weaver.png"
+  },
+  {
+    "hero": "Windranger",
+    "icon": "/static/heroes/windranger.png"
+  },
+  {
+    "hero": "Winter Wyvern",
+    "icon": "/static/heroes/winter-wyvern.png"
+  },
+  {
+    "hero": "Witch Doctor",
+    "icon": "/static/heroes/witch-doctor.png"
+  },
+  {
+    "hero": "Wraith King",
+    "icon": "/static/heroes/wraith-king.png"
+  },
+  {
+    "hero": "Zeus",
+    "icon": "/static/heroes/zeus.png"
+  }
+]

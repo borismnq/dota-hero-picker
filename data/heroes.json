@@ -1,0 +1,48 @@
+{
+  "Templar Assassin": {
+    "counters": ["Shadow Fiend", "Zeus"],
+    "countered_by": ["Phantom Lancer", "Razor"],
+    "synergy": ["Crystal Maiden", "Alchemist"]
+  },
+  "Juggernaut": {
+    "counters": ["Luna", "Alchemist"],
+    "countered_by": ["Razor", "Phantom Lancer"],
+    "synergy": ["Crystal Maiden", "Zeus"]
+  },
+  "Luna": {
+    "counters": ["Phantom Lancer", "Crystal Maiden"],
+    "countered_by": ["Juggernaut", "Templar Assassin"],
+    "synergy": ["Alchemist", "Shadow Fiend"]
+  },
+  "Razor": {
+    "counters": ["Juggernaut", "Templar Assassin"],
+    "countered_by": ["Luna", "Zeus"],
+    "synergy": ["Crystal Maiden", "Shadow Fiend"]
+  },
+  "Shadow Fiend": {
+    "counters": ["Razor", "Alchemist"],
+    "countered_by": ["Templar Assassin", "Zeus"],
+    "synergy": ["Crystal Maiden", "Luna"]
+  },
+  "Alchemist": {
+    "counters": ["Zeus", "Razor"],
+    "countered_by": ["Juggernaut", "Shadow Fiend"],
+    "synergy": ["Crystal Maiden", "Luna"]
+  },
+  "Phantom Lancer": {
+    "counters": ["Templar Assassin", "Zeus"],
+    "countered_by": ["Luna", "Juggernaut"],
+    "synergy": ["Crystal Maiden", "Alchemist"]
+  },
+  "Zeus": {
+    "counters": ["Razor", "Shadow Fiend"],
+    "countered_by": ["Templar Assassin", "Phantom Lancer"],
+    "synergy": ["Juggernaut", "Crystal Maiden"]
+  },
+  "Crystal Maiden": {
+    "counters": ["Phantom Lancer", "Alchemist"],
+    "countered_by": ["Luna", "Juggernaut"],
+    "synergy": ["Juggernaut", "Shadow Fiend"]
+  }
+}
+

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dota Picker LLM</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section id="hero-picker-view">
+        <header>
+          <h1>Dota Picker LLM</h1>
+          <p>Pick heroes for your pool, allies, and enemies, then ask Gemini for recommendations.</p>
+        </header>
+
+        <section class="section-controls">
+          <div class="section-actions">
+            <button id="clear-section-btn" class="secondary">Clear Selected Section</button>
+            <button id="clear-all-btn" class="secondary danger">Clear All</button>
+          </div>
+        </section>
+
+        <section class="selected-panels">
+          <div class="selected-panel active" data-section="my_heroes" role="button" tabindex="0" aria-label="Select My Heroes section">
+            <h2>My Heroes</h2>
+            <div id="my_heroes-selected" class="chip-list"></div>
+          </div>
+          <div class="selected-panel" data-section="ally_heroes" role="button" tabindex="0" aria-label="Select Allies section">
+            <h2>Allies</h2>
+            <div id="ally_heroes-selected" class="chip-list"></div>
+          </div>
+          <div class="selected-panel" data-section="enemy_heroes" role="button" tabindex="0" aria-label="Select Enemies section">
+            <h2>Enemies</h2>
+            <div id="enemy_heroes-selected" class="chip-list"></div>
+          </div>
+        </section>
+
+        <section>
+          <div class="toolbar">
+            <input id="search-input" type="search" placeholder="Search hero..." />
+            <button id="submit-btn">Recommend with LLM</button>
+          </div>
+          <div id="hero-grid" class="hero-grid"></div>
+        </section>
+      </section>
+
+      <section id="recommendation-view" class="hidden">
+        <header>
+          <h1>Last Recommendation</h1>
+          <p class="muted">Your latest generated recommendation will appear here.</p>
+        </header>
+
+        <section id="results" class="results hidden">
+          <h2>LLM Recommendations</h2>
+          <p id="summary" class="summary"></p>
+          <div id="recommendations-list"></div>
+          <p id="patch-context" class="muted"></p>
+          <a id="patch-source" class="muted" target="_blank" rel="noreferrer"></a>
+        </section>
+
+        <section id="recommendation-empty" class="results">
+          <p class="summary">No recommendation yet. Go to Hero Picker, select heroes, and generate one.</p>
+        </section>
+      </section>
+
+      <section id="error-box" class="error hidden"></section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="bottom-nav-btn active" data-view="hero-picker-view" type="button">Hero Picker</button>
+      <button class="bottom-nav-btn" data-view="recommendation-view" type="button">Recommendation</button>
+    </nav>
+
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>
